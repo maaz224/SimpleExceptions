@@ -1,0 +1,11 @@
+C:\Users\maazy\Documents\dsa\SimpleExceptions\bin\Debug\net8.0\SimpleExceptions.deps.json
+C:\Users\maazy\Documents\dsa\SimpleExceptions\bin\Debug\net8.0\SimpleExceptions.dll
+C:\Users\maazy\Documents\dsa\SimpleExceptions\bin\Debug\net8.0\SimpleExceptions.pdb
+C:\Users\maazy\Documents\dsa\SimpleExceptions\obj\Debug\net8.0\SimpleExceptions.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maazy\Documents\dsa\SimpleExceptions\obj\Debug\net8.0\SimpleExceptions.AssemblyInfoInputs.cache
+C:\Users\maazy\Documents\dsa\SimpleExceptions\obj\Debug\net8.0\SimpleExceptions.AssemblyInfo.cs
+C:\Users\maazy\Documents\dsa\SimpleExceptions\obj\Debug\net8.0\SimpleExceptions.csproj.CoreCompileInputs.cache
+C:\Users\maazy\Documents\dsa\SimpleExceptions\obj\Debug\net8.0\SimpleExceptions.dll
+C:\Users\maazy\Documents\dsa\SimpleExceptions\obj\Debug\net8.0\refint\SimpleExceptions.dll
+C:\Users\maazy\Documents\dsa\SimpleExceptions\obj\Debug\net8.0\SimpleExceptions.pdb
+C:\Users\maazy\Documents\dsa\SimpleExceptions\obj\Debug\net8.0\ref\SimpleExceptions.dll
